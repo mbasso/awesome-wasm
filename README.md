@@ -160,6 +160,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 
 ### Data processing
 - [jq-web - the JSON processing tool jq ported to the web with Emscripten](https://github.com/fiatjaf/jq-web)
+- [IBKR Flex XML Toolkit - Local-First Rust WebAssembly engine and CLI for Interactive Brokers Flex XML, 365-day FBAR peak, CRA T1135, and IRS Form 8949 tax pre-audits](https://github.com/luxiaolei/ibkr-flex-xml-toolkit)
 
 ### WebGL
 - [ammo.js - direct port of the Bullet physics engine to JavaScript using Emscripten](https://github.com/kripken/ammo.js)
