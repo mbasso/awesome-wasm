@@ -154,6 +154,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 - [Perspective - Streaming pivot visualization via WebAssembly](https://github.com/jpmorganchase/perspective)
 - [go-vdom-wasm - Webassembly VDOM to create web application using Golang(experimental)](https://github.com/mfrachet/go-vdom-wasm)
 - [seed - A Rust framework for creating web apps](https://seed-rs.org/)
+- [PDFCraft - 100% client-side PDF compressor, irreversible PII masker, and signer running in browser RAM via WebAssembly](https://github.com/Vishnu-cod/pdf-craft)
 - [Vugu - A modern UI library for Go+WebAssembly](https://www.vugu.org/)
 - [Vecty - Lets you build responsive and dynamic web frontends in Go using WebAssembly](https://vecty.io)
 - [Zwitterion - A web dev server that lets you import anything*](https://github.com/lastmjs/zwitterion)
