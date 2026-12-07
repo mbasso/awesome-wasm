@@ -137,6 +137,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 - [windtrap - A WASM VM written in Elixir](https://github.com/gballet/windtrap)
 - [Extism - the universal plug-in system to make your software programmable](https://github.com/extism/extism)
 - [Owi - a Wasm interpreter written in OCaml](https://github.com/OCamlPro/owi)
+- [H0-Wasm - Native WebAssembly interpreter and CLI written in H0, with module inspection and limited WASI support for Linux and Windows x64](https://github.com/h0lang/h0-wasm)
 
 ## Projects
 
