@@ -142,6 +142,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 
 ### AI
 - [Voy - A WASM vector similarity search engine written in Rust](https://github.com/tantaraio/voy)
+- [FaceScan Lab 478-Landmark Formulas - Open-source mathematical formulas for MediaPipe 478-point 3D facial anthropometry (canthal tilt, facial symmetry, golden ratio) with a zero-upload browser WASM demo](https://github.com/ShuanggeAI/facescanlab-478-landmark-formulas)
 
 ### Apache Server
 - [mod_wasm - An extension module for the Apache HTTP Server that enables the usage of WebAssembly (Wasm).](https://github.com/vmware-labs/mod_wasm)
