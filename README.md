@@ -162,7 +162,6 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 - [jq-web - the JSON processing tool jq ported to the web with Emscripten](https://github.com/fiatjaf/jq-web)
 - [PDFTransform](https://pdftransform.pages.dev) - 100% Client-Side WebAssembly PDF Editor, Merger, and OCR Suite (Zero Server Uploads).
 
-
 ### WebGL
 - [ammo.js - direct port of the Bullet physics engine to JavaScript using Emscripten](https://github.com/kripken/ammo.js)
 - [glas - Web**GL** in WebAssembly with **A**ssembly**S**cript, by LUME](https://github.com/lume/glas)
