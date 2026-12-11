@@ -420,6 +420,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 - [Squoosh.app - Compress and compare images with different codecs, right in your browser](https://squoosh.app)
 - [SketchUp - 3D modeling software](https://app.sketchup.com/app)
 - [WebViewer - a CAD, MS Office, and PDF SDK](https://www.pdftron.com/webviewer/demo/)
+- [VIN Decoder - Offline VIN lookups in the browser using a Rust WebAssembly module and a compressed snapshot of the NHTSA vPIC dataset, with no API calls](https://aikitllc.github.io/nhtsa-edge-api/)
 
 ## Resources in other languages
 
