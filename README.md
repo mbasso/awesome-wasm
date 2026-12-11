@@ -160,6 +160,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 
 ### Data processing
 - [jq-web - the JSON processing tool jq ported to the web with Emscripten](https://github.com/fiatjaf/jq-web)
+- [rulite - A Rust columnar data engine that packs the full NHTSA vPIC dataset into a 31.6 MB compressed snapshot and decodes VINs fully offline in the browser with WebAssembly; regenerating the production dataset from the snapshot is byte-identical (5,345 of 5,345 files)](https://github.com/AIKitLLC/nhtsa-edge-api)
 
 ### WebGL
 - [ammo.js - direct port of the Bullet physics engine to JavaScript using Emscripten](https://github.com/kripken/ammo.js)
