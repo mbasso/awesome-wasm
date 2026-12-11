@@ -157,6 +157,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 - [Vugu - A modern UI library for Go+WebAssembly](https://www.vugu.org/)
 - [Vecty - Lets you build responsive and dynamic web frontends in Go using WebAssembly](https://vecty.io)
 - [Zwitterion - A web dev server that lets you import anything*](https://github.com/lastmjs/zwitterion)
+- [Parallax - Rust GPUI apps in the browser on WebGPU or WebGL2, the same code as on desktop and mobile, with live islands in HTML pages and a screen-reader DOM](https://github.com/xuckless/parallax)
 
 ### Data processing
 - [jq-web - the JSON processing tool jq ported to the web with Emscripten](https://github.com/fiatjaf/jq-web)
