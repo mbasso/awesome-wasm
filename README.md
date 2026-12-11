@@ -166,6 +166,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 - [glas - Web**GL** in WebAssembly with **A**ssembly**S**cript, by LUME](https://github.com/lume/glas)
 - [Particle System - an experiment designed to benchmark web technologies: ES6, Emscripten and Web Assembly](https://github.com/leefsmp/Particle-System)
 - [Oryol - a small, portable 3D coding framework written in C++](https://floooh.github.io/oryol/)
+- [NEBULA - 3D Demos in Rust and WebAssembly with Macroquad: A Shadow-Mapped City, Plus a Fly Brain and the US Code Queried by an In-Browser Database](https://github.com/AIKitLLC/nebula-wasm)
 
 ### webpack
 - [wasm-loader - WASM webpack loader](https://github.com/ballercat/wasm-loader)
