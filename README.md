@@ -420,6 +420,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 - [Squoosh.app - Compress and compare images with different codecs, right in your browser](https://squoosh.app)
 - [SketchUp - 3D modeling software](https://app.sketchup.com/app)
 - [WebViewer - a CAD, MS Office, and PDF SDK](https://www.pdftron.com/webviewer/demo/)
+- [PrivCAD - a zero-upload browser CAD viewer running self-hosted OpenCASCADE WASM in a Web Worker for STEP/IGES solids plus local mesh repair](https://privcad.com/step-viewer/)
 
 ## Resources in other languages
 
