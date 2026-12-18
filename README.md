@@ -420,6 +420,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 - [Squoosh.app - Compress and compare images with different codecs, right in your browser](https://squoosh.app)
 - [SketchUp - 3D modeling software](https://app.sketchup.com/app)
 - [WebViewer - a CAD, MS Office, and PDF SDK](https://www.pdftron.com/webviewer/demo/)
+- [YUVCodec - Client-side Rust/WASM raw YUV/MIPI RAW10 viewer, SSIM diff, and H.264/HEVC bitstream analyzer](https://yuvcodec.com)
 
 ## Resources in other languages
 
