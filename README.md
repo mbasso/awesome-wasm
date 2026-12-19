@@ -205,6 +205,8 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 - [crypto-js-wasm - An alternate to crypto-js implemented with WebAssembly and ESM](https://github.com/originjs/crypto-js-wasm)
 - [ssheasy - An online ssh and sft client](https://github.com/hullarb/ssheasy)
 
+- [Go WebP](https://gowebp.io/) — Client-side batch image converter/compressor compiling libwebp to WebAssembly (SIMD with portable Safari fallback).
+
 ## Languages
 
 ### Esoteric
