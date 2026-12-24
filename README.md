@@ -420,6 +420,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 - [Squoosh.app - Compress and compare images with different codecs, right in your browser](https://squoosh.app)
 - [SketchUp - 3D modeling software](https://app.sketchup.com/app)
 - [WebViewer - a CAD, MS Office, and PDF SDK](https://www.pdftron.com/webviewer/demo/)
+- [LivePhotoGo - Client-side MP4/GIF to Apple Live Photo converter and GIF background remover powered by FFmpeg.wasm and ONNX Runtime Web](https://livephotogo.com/mp4-to-live-photo)
 
 ## Resources in other languages
 
