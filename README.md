@@ -260,6 +260,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 ### Other
 - [Lys - a functional language that compiles to WebAssembly](https://github.com/lys-lang/lys)
 - [Never - statically typed, embeddable functional programming language](https://github.com/never-lang/never)
+- [Velith - An open source language for apps, websites, AI training, maths, animations and graphics, with machine-checked proofs; compiles through C and to WebAssembly](https://github.com/opencodepers/velith)
 
 ## Tools
 
