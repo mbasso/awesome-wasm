@@ -166,6 +166,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 - [glas - Web**GL** in WebAssembly with **A**ssembly**S**cript, by LUME](https://github.com/lume/glas)
 - [Particle System - an experiment designed to benchmark web technologies: ES6, Emscripten and Web Assembly](https://github.com/leefsmp/Particle-System)
 - [Oryol - a small, portable 3D coding framework written in C++](https://floooh.github.io/oryol/)
+- [Sculta Studio - browser parametric 3D CAD workbench running the pure-Rust sculta-3d modeling kernel in WebAssembly with WebGL preview and watertight STL/STEP/3MF/GLB export](https://sculta.org/)
 
 ### webpack
 - [wasm-loader - WASM webpack loader](https://github.com/ballercat/wasm-loader)
