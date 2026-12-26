@@ -260,6 +260,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 ### Other
 - [Lys - a functional language that compiles to WebAssembly](https://github.com/lys-lang/lys)
 - [Never - statically typed, embeddable functional programming language](https://github.com/never-lang/never)
+- [Verlo - AI-native flat-SSA language with capability verification, deterministic `.vrb` binaries, real Wasm output, and an in-browser playground](https://github.com/Yosefnoorani/Verlo)
 
 ## Tools
 
