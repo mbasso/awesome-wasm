@@ -72,3 +72,8 @@ available at [http://contributor-covenant.org/version/1/4][version]
 
 [homepage]: http://contributor-covenant.org
 [version]: http://contributor-covenant.org/version/1/4/
+
+
+## Tools
+
+- [BloodKit](https://github.com/z99wE/BloodKit) - Blood-language to npm toolkit: packages Blood code as WebAssembly with JS/TS bindings, ABI compatibility checks, Vite integration and CI release validation.
