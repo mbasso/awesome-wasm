@@ -258,6 +258,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 - [wam - Superset of wast syntax that is more convenient for humans to write directly](https://github.com/kanaka/wam)
 
 ### Other
+- [Brakvo - Spanish/English programming language built with math recipes, Studio on the web, compiles to native/WASM](https://brakvo.pages.dev/?utm_source=awesome-wasm&utm_medium=directory&utm_campaign=promo_tanda2)
 - [Lys - a functional language that compiles to WebAssembly](https://github.com/lys-lang/lys)
 - [Never - statically typed, embeddable functional programming language](https://github.com/never-lang/never)
 
