@@ -71,6 +71,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 - [Developer's Guide](http://webassembly.org/getting-started/developers-guide/)
 - [Wasmbyexample - Hands-On Introduction Examples and Tutorials for Webassembly](https://wasmbyexample.dev/)
 - [wasmCloud Quickstart - Build and deploy a WebAssembly component in Rust or TypeScript](https://wasmcloud.com/docs/quickstart/)
+- [Sandbox an MCP Server - Run an MCP server as a WebAssembly component with Cosmonic Desktop](https://cosmonic.com/mcp-security/sandbox-an-mcp-server/)
 - [Introduction to WebAssembly Text (2021)](https://awesome.red-badger.com/chriswhealy/introduction-to-web-assembly-text)
 - [Hands-On Webassembly: Try the Basics (2020)](https://evilmartians.com/chronicles/hands-on-webassembly-try-the-basics)
 - [Using WebAssembly modules in C# (2020)](https://platform.uno/blog/using-webassembly-modules-in-c/)
@@ -144,6 +145,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 
 ### AI
 - [Voy - A WASM vector similarity search engine written in Rust](https://github.com/tantaraio/voy)
+- [Cosmonic Desktop - Runs AI agents and MCP servers in WebAssembly sandboxes on macOS, Windows, and Linux, built with wasmCloud](https://cosmonic.com/desktop/)
 
 ### Apache Server
 - [mod_wasm - An extension module for the Apache HTTP Server that enables the usage of WebAssembly (Wasm).](https://github.com/vmware-labs/mod_wasm)
