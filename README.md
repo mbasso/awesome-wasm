@@ -140,6 +140,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 - [Extism - the universal plug-in system to make your software programmable](https://github.com/extism/extism)
 - [Owi - a Wasm interpreter written in OCaml](https://github.com/OCamlPro/owi)
 - [wasmCloud - CNCF platform for running WebAssembly components across clouds, Kubernetes, and edge](https://github.com/wasmCloud/wasmCloud)
+- [Cosmonic Control - Kubernetes-native WebAssembly platform with credential brokering, workload identity, and policy, built with wasmCloud](https://cosmonic.com/control/)
 
 ## Projects
 
