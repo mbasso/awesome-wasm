@@ -70,6 +70,8 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 ## Tutorials
 - [Developer's Guide](http://webassembly.org/getting-started/developers-guide/)
 - [Wasmbyexample - Hands-On Introduction Examples and Tutorials for Webassembly](https://wasmbyexample.dev/)
+- [wasmCloud Quickstart - Build and deploy a WebAssembly component in Rust or TypeScript](https://wasmcloud.com/docs/quickstart/)
+- [Sandbox an MCP Server - Run an MCP server as a WebAssembly component with Cosmonic Desktop](https://cosmonic.com/mcp-security/sandbox-an-mcp-server/)
 - [Introduction to WebAssembly Text (2021)](https://awesome.red-badger.com/chriswhealy/introduction-to-web-assembly-text)
 - [Hands-On Webassembly: Try the Basics (2020)](https://evilmartians.com/chronicles/hands-on-webassembly-try-the-basics)
 - [Using WebAssembly modules in C# (2020)](https://platform.uno/blog/using-webassembly-modules-in-c/)
@@ -137,11 +139,14 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 - [windtrap - A WASM VM written in Elixir](https://github.com/gballet/windtrap)
 - [Extism - the universal plug-in system to make your software programmable](https://github.com/extism/extism)
 - [Owi - a Wasm interpreter written in OCaml](https://github.com/OCamlPro/owi)
+- [wasmCloud - CNCF platform for running WebAssembly components across clouds, Kubernetes, and edge](https://github.com/wasmCloud/wasmCloud)
+- [Cosmonic Control - Kubernetes-native WebAssembly platform with credential brokering, workload identity, and policy, built with CNCF wasmCloud](https://cosmonic.com/control/)
 
 ## Projects
 
 ### AI
 - [Voy - A WASM vector similarity search engine written in Rust](https://github.com/tantaraio/voy)
+- [Cosmonic Desktop - Runs AI agents and MCP servers in WebAssembly sandboxes on macOS, Windows, and Linux, built with CNCF wasmCloud](https://cosmonic.com/desktop/)
 
 ### Apache Server
 - [mod_wasm - An extension module for the Apache HTTP Server that enables the usage of WebAssembly (Wasm).](https://github.com/vmware-labs/mod_wasm)
@@ -217,12 +222,14 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 - [Go - Go programming language WebAssembly support](https://github.com/golang/go/wiki/WebAssembly)
 - [Compiling Go to WebAssembly](https://www.sitepen.com/blog/compiling-go-to-webassembly/)
 - [VueGo -  WebAssembly Vue.js wrapper written in Go](https://gitlab.com/AndrusGerman/vuego)
+- [Go Language Guide for CNCF wasmCloud - Build WebAssembly components with TinyGo or componentize-go](https://wasmcloud.com/docs/wash/developer-guide/language-support/go/)
 
 ### JavaScript-family
 - [AssemblyScript - A subset of TypeScript that compiles to WebAssembly](https://github.com/AssemblyScript/assemblyscript)
 - [Getting Started with AssemblyScript](https://www.sitepen.com/blog/getting-started-with-assemblyscript/)
 - [TurboScript - A TypeScript-like language that compiles to asm.js and WebAssembly (unmaintained)](https://github.com/01alchemist/TurboScript)
 - [speedy.js - Accelerate JavaScript Applications by Compiling to WebAssembly (unmaintained)](https://github.com/MichaReiser/speedy.js)
+- [TypeScript Language Guide for CNCF wasmCloud - Build WebAssembly components with jco and ComponentizeJS](https://wasmcloud.com/docs/wash/developer-guide/language-support/typescript/)
 
 ### Kotlin
 - [Kotlin/Wasm (Kotlin WebAssembly)](https://kotl.in/wasm)
@@ -251,6 +258,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 - [wasmi - WebAssembly interpreter in pure Rust](https://github.com/paritytech/wasmi)
 - [awesome-rust](https://github.com/rust-unofficial/awesome-rust) (*has scattered references to targeting WASM*)
 - [Ruffle - Adobe Flash Player emulator written in the Rust](https://github.com/ruffle-rs/ruffle)
+- [Rust Language Guide for CNCF wasmCloud - Build WebAssembly components with the wasm32-wasip2 target](https://wasmcloud.com/docs/wash/developer-guide/language-support/rust/)
 
 ### WASM-like
 - [wah - a slightly higher-level language superset of webassembly](https://github.com/tmcw/wah)
@@ -273,6 +281,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 - [WABT - A suite of tools that help working with WASM binary files](https://github.com/WebAssembly/wabt)
 - [webassembly-binary-toolkit - The WABT tools installable as an npm package](https://github.com/mafintosh/webassembly-binary-toolkit)
 - [Owi - A WebAssembly toolkit and cross-language bug-finder](https://github.com/OCamlPro/owi)
+- [wash - Wasm Shell, a CLI for developing, building, and publishing WebAssembly components](https://wasmcloud.com/docs/wash/)
 
 ## Gists
 - [Standalone WebAssembly Example](https://gist.github.com/kripken/59c67556dc03bb6d57052fedef1e61ab)
@@ -315,6 +324,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 - [WebAssembly Jobs](https://webassemblyjobs.com)
 
 ## Articles
+- [WebAssembly Components: The Next Wave of Cloud Native Computing (2024)](https://www.cncf.io/blog/2024/07/09/webassembly-components-the-next-wave-of-cloud-native-computing/)
 - [WebAssembly Fixed-Width SIMD from C# (2023)](https://platform.uno/blog/safari-16-4-support-for-webassembly-fixed-width-simd-how-to-use-it-with-c/)
 - [WebAssembly and SIMD: A Match Made in the Browser (2020)](https://medium.com/@robaboukhalil/webassembly-and-simd-7a7daa4f2ecd)
 - [WebAssembly at eBay: A Real-World Use Case (2019)](https://medium.com/ebaytech/webassembly-at-ebay-a-real-world-use-case-ef888f38b537)
@@ -349,6 +359,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 
 ## Video
 - [The Complete WebAssembly Course - From Beginner to Advanced! (2024-01)](https://www.youtube.com/watch?v=eYekV2Do0YU)
+- [Build Features Faster with WebAssembly Components (QCon New York 2023-06)](https://www.infoq.com/presentations/webassembly-components/)
 - [What is WebAssembly? By Some of its Creators (2019-08)](https://www.youtube.com/watch?v=fvkIQfRZ-Y0)
 - [Level up Your Web Apps with WebAssembly (PerfMatters Conference 2019-04)](https://www.youtube.com/watch?v=o-2PLhMVBYU)
 - [Go WebAssembly Tutorial - Building a Calculator (2018-08)](https://www.youtube.com/watch?v=4kBvvk2Bzis)
