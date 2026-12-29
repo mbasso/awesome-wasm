@@ -420,6 +420,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 - [Squoosh.app - Compress and compare images with different codecs, right in your browser](https://squoosh.app)
 - [SketchUp - 3D modeling software](https://app.sketchup.com/app)
 - [WebViewer - a CAD, MS Office, and PDF SDK](https://www.pdftron.com/webviewer/demo/)
+- [Kanti TTS - English text to speech in the browser, with a 254 KB voice and engine in C compiled to WebAssembly](https://kantiai.com)
 
 ## Resources in other languages
 
