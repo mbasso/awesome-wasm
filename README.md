@@ -420,6 +420,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 - [Squoosh.app - Compress and compare images with different codecs, right in your browser](https://squoosh.app)
 - [SketchUp - 3D modeling software](https://app.sketchup.com/app)
 - [WebViewer - a CAD, MS Office, and PDF SDK](https://www.pdftron.com/webviewer/demo/)
+- [SnapApp Legacy Document Openers - Zero-upload WebAssembly WordPerfect (.wpd), Microsoft Works (.wps), and Visio (.vsd/.vsdx) readers compiled from libwpd, libwps, libwpg, and libvisio](https://snapapp.im/open-wpd-file)
 
 ## Resources in other languages
 
