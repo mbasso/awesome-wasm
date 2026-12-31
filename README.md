@@ -260,6 +260,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 ### Other
 - [Lys - a functional language that compiles to WebAssembly](https://github.com/lys-lang/lys)
 - [Never - statically typed, embeddable functional programming language](https://github.com/never-lang/never)
+- [PRPL - Typed systems language compiling to WASI and browser WebAssembly with a Rust-WASM online IDE](https://github.com/thecharge/prpl-lang)
 
 ## Tools
 
