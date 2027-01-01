@@ -420,6 +420,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 - [Squoosh.app - Compress and compare images with different codecs, right in your browser](https://squoosh.app)
 - [SketchUp - 3D modeling software](https://app.sketchup.com/app)
 - [WebViewer - a CAD, MS Office, and PDF SDK](https://www.pdftron.com/webviewer/demo/)
+- [BotsTest AI Lab](https://ai.botstest.com/) - Interactive browser 3D physics and robotics simulator combining MuJoCo 4.2.0 WASM, Rapier3D WASM, and Cannon-es with Three.js WebGL rendering across 74 robot models and 35 scenes
 
 ## Resources in other languages
 
