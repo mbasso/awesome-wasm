@@ -408,6 +408,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 
 ## Demos
 - [Aphrós - finite volume solver for incompressible multiphase flows](https://cselab.github.io/aphros/wasm/hydro.html)
+- [clarabel.mbt Studio - offline 7-cone convex optimizer (LP/QP/SOCP/Exp/Power/GenPower/SDP) compiled from pure MoonBit to zero-FFI WebAssembly](https://zhangjie520.github.io/clarabel/demo/)
 - [Cubes - direct port of the Bullet physics engine](http://kripken.github.io/ammo.js/examples/webgl_demo/ammo.wasm.html)
 - [Basic4GL](http://basic4gl.net/mobile/Development/webasm/basic4gl.html)
 - [Symatem - an Ontology Engine, Visualizer, and Editor](http://symatem.github.io/)
