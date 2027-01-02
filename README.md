@@ -66,6 +66,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 - [Assembleash - WebAssembly and Typescript-like languages playground](https://github.com/MaxGraey/Assembleash)
 - [Wat2Wasm](https://cdn.rawgit.com/WebAssembly/wabt/fb986fbd/demo/wat2wasm/)
 - [Wasm2Wat](https://cdn.rawgit.com/WebAssembly/wabt/fb986fbd/demo/wasm2wat/)
+- [PhysMat WASM Guardrail Arena](https://physmatlab.com/bounty-arena/) - Interactive verification arena featuring five standalone zero-import WASM32 invariant guardrail binaries (296 B - 532 B) with Z3-proved bounds and a downloadable warmup challenge.
 
 ## Tutorials
 - [Developer's Guide](http://webassembly.org/getting-started/developers-guide/)
