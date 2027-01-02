@@ -142,6 +142,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 
 ### AI
 - [Voy - A WASM vector similarity search engine written in Rust](https://github.com/tantaraio/voy)
+- [ExamSlice](https://github.com/examslice/examslice) - Local-first in-browser exam paper question splitter & multi-level nester running FP16 ONNX layout/OCR and a 3.35 MB 2D layout-graph transformer via WebGPU and multi-threaded WebAssembly.
 
 ### Apache Server
 - [mod_wasm - An extension module for the Apache HTTP Server that enables the usage of WebAssembly (Wasm).](https://github.com/vmware-labs/mod_wasm)
