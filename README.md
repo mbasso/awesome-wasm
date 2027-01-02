@@ -420,6 +420,8 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 - [Squoosh.app - Compress and compare images with different codecs, right in your browser](https://squoosh.app)
 - [SketchUp - 3D modeling software](https://app.sketchup.com/app)
 - [WebViewer - a CAD, MS Office, and PDF SDK](https://www.pdftron.com/webviewer/demo/)
+- [VectorMagik](https://vectormagik.lunarwerx.com/app/) - Client-side PNG/JPEG to SVG/PDF/EPS image vectorizer with a node editor running locally in WebAssembly (proprietary; free for personal use).
+
 
 ## Resources in other languages
 
