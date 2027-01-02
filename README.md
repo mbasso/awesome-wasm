@@ -300,6 +300,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 - [Gameboy emulator written in Rust and compiled to WebAssembly](https://github.com/raphamorim/gameboy)
 - [Boytacean - A fast Game Boy Emulator written in Rust and running in the Browser using WebAssembly](https://github.com/joamag/boytacean)
 - [Pyxel - A Retro Game Engine for Python With a Rust Core, Running in the Browser via WebAssembly](https://github.com/kitao/pyxel)
+- [VOIDFORGE - N-body gravity sandbox game with a Rust/WebAssembly engine, playable in the browser](https://github.com/myc20102026-alt/voidforge)
 
 
 ## Benchmarks
@@ -446,4 +447,3 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 [![CC0](http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 
 To the extent possible under law, [Matteo Basso](https://github.com/mbasso) has waived all copyright and related or neighboring rights to this work.
-- [VOIDFORGE - N-body gravity sandbox game with a Rust/WebAssembly engine, playable in the browser](https://github.com/myc20102026-alt/voidforge)
